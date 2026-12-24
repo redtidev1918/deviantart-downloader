@@ -83,8 +83,8 @@ devart-dl login browser   # 打开你的 Chrome 登录，自动保存 Cookie，�
 - [requests](https://github.com/psf/requests)：HTTP 客户端。
 - 登录与归档目录的实现与 [gallery-dl](https://github.com/mikf/gallery-dl) 交叉核对过。
 
-## 许可证与免责声明
+## 代码许可与使用说明
 
 本项目基于 [MIT License](LICENSE) 开源。
 
-**注意**：本工具仅供个人学习和研究使用。使用者应遵守 DeviantArt 服务条款及版权规定，请勿用于商业用途或大规模抓取导致服务器过载。作者不对任何滥用后果负责。
+MIT 许可适用于本工具代码，不适用于通过工具获取的插画、视频或其他平台内容。请遵守 [DeviantArt 服务条款](https://www.deviantart.com/about/policy/service/)，并按权利人授权使用、署名或分享作品。能下载或能浏览，不代表可以转载或商用。
